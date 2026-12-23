@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Composants — support technique ChapeauDent</title>
+<meta name="description" content="Page technique : composants réutilisables du démonstrateur ChapeauDent.">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+<header class="site-header"><div class="site-header__inner">
+<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">C</span>ChapeauDent</a>
+<nav class="nav" aria-label="Navigation principale"><ul><li><a href="index.html#recherche">Rechercher</a></li><li><a href="confirmation.html#mes-rendez-vous">Mes rendez-vous</a></li><li><a href="index.html#aide">Aide</a></li></ul></nav>
+</div></header>
+<div class="demo-notice"><div class="container"><p>Démonstrateur pédagogique ChapeauDent — aucun rendez-vous réel. N’utilisez aucune donnée personnelle ou médicale réelle.</p></div></div>
+<main id="contenu" tabindex="-1"><div class="container">
+
+<h1>Composants (support technique)</h1>
+<p class="panel panel--info">Cette page n’est pas un écran du parcours. Elle sert à inspecter et tester les composants.</p>
+<section aria-labelledby="c-actions"><h2 id="c-actions">Actions</h2>
+<p><a class="btn btn--primary" href="index.html">Action primaire</a> <button class="btn btn--secondary" type="button">Action secondaire</button> <button class="btn btn--primary" type="button" disabled>Action désactivée</button></p>
+<p><a class="btn btn--secondary" href="cabinet.html">Consulter les informations détaillées du cabinet</a></p>
+<p><a class="btn btn--secondary" lang="en" href="cabinet.html">View the practice details and available appointment</a></p></section>
+<section aria-labelledby="c-champs"><h2 id="c-champs">Champs</h2>
+<div class="field"><label for="c-normal">Champ normal</label><input id="c-normal" type="text" value="Valeur de test"></div>
+<div class="field"><label for="c-aide">Champ avec aide</label><input id="c-aide" type="text" aria-describedby="c-aide-h"><p id="c-aide-h" class="help">Texte d’aide associé au champ.</p></div>
+<div class="field field--error"><label for="c-err">Adresse e-mail de test</label><input id="c-err" type="email" value="patient.test@" aria-invalid="true" aria-describedby="c-err-m"><p id="c-err-m" class="error-msg"><span aria-hidden="true">⚠ </span>Saisissez une adresse au format patient.test@example.com.</p></div>
+<div class="field"><div class="check"><input id="c-chk" type="checkbox"><label for="c-chk">Case facultative (non cochée par défaut)</label></div></div></section>
+<section aria-labelledby="c-cartes"><h2 id="c-cartes">Cartes</h2>
+<article class="panel card"><h3>Cabinet du Parc — fictif</h3><p class="muted">12 rue Exemple, 69003 Lyon — adresse fictive</p><p><a href="cabinet.html">Consulter les informations détaillées du cabinet</a></p></article>
+<div class="panel panel--empty"><h3>Exemple d’état vide</h3><p>Aucun créneau disponible dans cet exemple. Dans une future version interactive, vous pourriez modifier les critères de recherche.</p></div></section>
+<section aria-labelledby="c-nav"><h2 id="c-nav">Navigation</h2>
+<p>Lien d’évitement : appuyez sur Tab dès l’arrivée sur la page ; « Aller au contenu principal » apparaît. Le lien courant de la navigation est signalé par <code>aria-current="page"</code> et un soulignement épais (voir « Mes rendez-vous » sur la page de confirmation). Sur mobile, la navigation reste visible et passe à la ligne.</p></section>
+<section aria-labelledby="c-cookie"><h2 id="c-cookie">Bandeau cookies — maquette statique</h2>
+<p class="small">Représentation du PDF uniquement : ce site n’utilise aucun traceur et ne gère aucun consentement.</p>
+<div class="cookie-example" role="group" aria-label="Exemple de bandeau cookies (maquette)"><h3>Vos données, votre choix</h3>
+<p>Exemple de bandeau : « Fermer ce bandeau ne vaut pas acceptation ». Aucun cookie n’est déposé par ce site.</p>
+<div class="cookie-example__actions"><button class="btn btn--secondary" type="button" disabled>Refuser</button><button class="btn btn--secondary" type="button" disabled>Accepter</button><button class="btn btn--secondary" type="button" disabled>Personnaliser</button></div></div></section>
+</div></main>
+<footer class="site-footer"><div class="container">
+<nav aria-label="Informations"><ul>
+<li><a href="index.html#informations">Informations de publication</a></li>
+<li><a href="index.html#confidentialite">Confidentialité</a></li>
+<li><a href="index.html#accessibilite">Accessibilité</a></li>
+<li><a href="index.html#aide">Aide</a></li>
+<li><a href="composants.html">Composants (support technique)</a></li>
+</ul></nav>
+<p class="small">Projet de formation fictif — aucun traceur, aucun cookie applicatif.</p>
+</div></footer>
+</body>
+</html>

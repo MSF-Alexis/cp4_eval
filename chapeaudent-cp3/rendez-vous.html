@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulaire de démonstration — ChapeauDent</title>
+<meta name="description" content="Formulaire de démonstration ChapeauDent : aucune donnée n’est transmise ni enregistrée.">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+<header class="site-header"><div class="site-header__inner">
+<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">C</span>ChapeauDent</a>
+<nav class="nav" aria-label="Navigation principale"><ul><li><a href="index.html#recherche">Rechercher</a></li><li><a href="confirmation.html#mes-rendez-vous">Mes rendez-vous</a></li><li><a href="index.html#aide">Aide</a></li></ul></nav>
+</div></header>
+<div class="demo-notice"><div class="container"><p>Démonstrateur pédagogique ChapeauDent — aucun rendez-vous réel. N’utilisez aucune donnée personnelle ou médicale réelle.</p></div></div>
+<main id="contenu" tabindex="-1"><div class="container">
+
+<p><a href="cabinet.html">‹ Retour au cabinet</a></p>
+<p class="step">Étape 4 sur 5 — Vos informations</p>
+<h1>Vos informations</h1>
+<div class="layout-form">
+<form action="confirmation.html" method="get" aria-labelledby="t-form">
+<h2 id="t-form" class="visually-hidden">Formulaire de démonstration</h2>
+<div class="panel panel--info"><strong>Votre créneau de démonstration</strong><br>Cabinet du Parc — fictif<br>Mercredi 18 novembre 2026 à 14 h 30</div>
+<p class="small">Les champs marqués d’un astérisque (*) sont obligatoires. Utilisez uniquement des données de test.</p>
+<div class="field"><label for="civilite">Civilité de test (facultatif)</label><select id="civilite"><option value="">Non précisé</option><option>Mme</option><option>M.</option></select></div>
+<div class="field"><label for="nom">Nom de test <span class="req">*</span></label><input id="nom" type="text" required autocomplete="off" aria-describedby="aide-nom"><p id="aide-nom" class="help">Exemple : PatientTest</p></div>
+<div class="field"><label for="prenom">Prénom de test <span class="req">*</span></label><input id="prenom" type="text" required autocomplete="off" aria-describedby="aide-prenom"><p id="aide-prenom" class="help">Exemple : Demo</p></div>
+<div class="field"><label for="naissance">Date de naissance de test (facultatif)</label><input id="naissance" type="text" inputmode="numeric" pattern="\d{2}/\d{2}/\d{4}" autocomplete="off" aria-describedby="aide-naissance"><p id="aide-naissance" class="help">Format JJ/MM/AAAA. Donnée fictive, par exemple 01/01/1950.</p></div>
+<div class="field"><label for="tel">Téléphone de test (facultatif)</label><input id="tel" type="tel" autocomplete="off" aria-describedby="aide-tel"><p id="aide-tel" class="help">Aucun appel ni SMS ne sera envoyé.</p></div>
+<div class="field"><label for="email">E-mail de test <span class="req">*</span></label><input id="email" type="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" autocomplete="off" aria-describedby="aide-email"><p id="aide-email" class="help">Exemple : patient.test@example.com</p></div>
+<div class="field"><label for="motif">Motif de démonstration</label><input id="motif" type="text" value="Contrôle / détartrage — exemple" readonly aria-describedby="aide-motif"><p id="aide-motif" class="help">Champ en lecture seule : ne saisissez aucune information médicale.</p></div>
+<div class="field"><div class="check"><input id="rappel" type="checkbox" aria-describedby="aide-rappel"><label for="rappel">Je souhaite voir l’exemple de préférence de rappel (facultatif)</label></div><p id="aide-rappel" class="help">Préférence présentée à titre d’exemple. Aucun rappel ne sera envoyé et ce choix n’est pas conservé.</p></div>
+<button class="btn btn--primary btn--block" type="submit">Poursuivre la simulation</button>
+</form>
+<aside class="panel panel--info" aria-labelledby="t-info-form"><h2 id="t-info-form" style="margin-top:0">Information</h2>
+<p>Ce formulaire est un exercice d’intégration. Les valeurs saisies ne sont ni transmises ni enregistrées par cette application. N’indiquez aucune information personnelle ou médicale réelle.</p></aside>
+</div>
+</div></main>
+<footer class="site-footer"><div class="container">
+<nav aria-label="Informations"><ul>
+<li><a href="index.html#informations">Informations de publication</a></li>
+<li><a href="index.html#confidentialite">Confidentialité</a></li>
+<li><a href="index.html#accessibilite">Accessibilité</a></li>
+<li><a href="index.html#aide">Aide</a></li>
+<li><a href="composants.html">Composants (support technique)</a></li>
+</ul></nav>
+<p class="small">Projet de formation fictif — aucun traceur, aucun cookie applicatif.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "notice": "Jeu pédagogique fictif. Aucun établissement, patient, rendez-vous ou contact réel.",
+  "cabinets": [
+    {"id":"c-lyon-01","name":"Cabinet Démo des Tilleuls","city":"Lyon","address":"10 voie fictive des Tilleuls, Lyon — adresse de démonstration","pmr":true,"practitioners":["Dr Démo A"],"openingHours":"Lundi au vendredi, 9 h–18 h"},
+    {"id":"c-villeurbanne-01","name":"Cabinet Démo du Parc","city":"Villeurbanne","address":"20 voie fictive du Parc, Villeurbanne — adresse de démonstration","pmr":false,"practitioners":["Dr Démo B"],"openingHours":"Lundi au vendredi, 8 h 30–17 h 30"},
+    {"id":"c-lyon-02","name":"Cabinet Démo des Berges","city":"Lyon","address":"30 voie fictive des Berges, Lyon — adresse de démonstration","pmr":true,"practitioners":["Dr Démo C"],"openingHours":"Lundi au jeudi, 9 h–19 h"}
+  ],
+  "creneaux": [
+    {"id":"s-lyon-01","cabinetId":"c-lyon-01","startsAt":"2026-11-16T09:00:00+01:00","durationMinutes":30,"motif":"bilan","available":true},
+    {"id":"s-lyon-02","cabinetId":"c-lyon-01","startsAt":"2026-11-16T10:00:00+01:00","durationMinutes":30,"motif":"detartrage","available":true},
+    {"id":"s-lyon-03","cabinetId":"c-lyon-01","startsAt":"2026-11-17T14:00:00+01:00","durationMinutes":30,"motif":"consultation","available":true},
+    {"id":"s-villeurbanne-01","cabinetId":"c-villeurbanne-01","startsAt":"2026-11-16T09:30:00+01:00","durationMinutes":30,"motif":"bilan","available":true},
+    {"id":"s-villeurbanne-02","cabinetId":"c-villeurbanne-01","startsAt":"2026-11-17T11:00:00+01:00","durationMinutes":30,"motif":"detartrage","available":true},
+    {"id":"s-berges-01","cabinetId":"c-lyon-02","startsAt":"2026-11-18T15:00:00+01:00","durationMinutes":30,"motif":"consultation","available":true},
+    {"id":"s-berges-02","cabinetId":"c-lyon-02","startsAt":"2026-11-18T16:00:00+01:00","durationMinutes":30,"motif":"bilan","available":false}
+  ],
+  "rendezVous": [
+    {"id":"RDV-DEMO-001","cabinetId":"c-lyon-01","slotId":"historique-01","startsAt":"2026-11-09T09:00:00+01:00","motif":"bilan","status":"en_attente","createdAt":"2026-11-01T12:00:00.000Z","reminders":false},
+    {"id":"RDV-DEMO-002","cabinetId":"c-villeurbanne-01","slotId":"historique-02","startsAt":"2026-11-10T11:00:00+01:00","motif":"detartrage","status":"confirme","createdAt":"2026-11-01T13:00:00.000Z","reminders":true},
+    {"id":"RDV-DEMO-003","cabinetId":"c-lyon-02","slotId":"historique-03","startsAt":"2026-11-11T14:00:00+01:00","motif":"consultation","status":"annule","createdAt":"2026-11-01T14:00:00.000Z","reminders":false}
+  ]
+}

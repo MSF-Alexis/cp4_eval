@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChapeauDent — démonstrateur pédagogique de prise de rendez-vous dentaire</title>
+<meta name="description" content="Démonstrateur pédagogique ChapeauDent : intégration HTML/CSS d’un parcours fictif de prise de rendez-vous chez le dentiste. Aucun rendez-vous réel.">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+<header class="site-header"><div class="site-header__inner">
+<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">C</span>ChapeauDent</a>
+<nav class="nav" aria-label="Navigation principale"><ul><li><a href="index.html#recherche">Rechercher</a></li><li><a href="confirmation.html#mes-rendez-vous">Mes rendez-vous</a></li><li><a href="index.html#aide">Aide</a></li></ul></nav>
+</div></header>
+<div class="demo-notice"><div class="container"><p>Démonstrateur pédagogique ChapeauDent — aucun rendez-vous réel. N’utilisez aucune donnée personnelle ou médicale réelle.</p></div></div>
+<main id="contenu" tabindex="-1"><div class="container">
+
+<section class="hero" aria-labelledby="t-accueil">
+<h1 id="t-accueil">Prenez rendez-vous chez le dentiste, simplement.</h1>
+<p class="lead">Découvrez le parcours de réservation dans ce démonstrateur pédagogique. Aucun rendez-vous réel n’est proposé.</p>
+<form id="recherche" action="resultats.html" method="get" aria-labelledby="t-recherche">
+<h2 id="t-recherche" class="visually-hidden">Recherche de démonstration</h2>
+<div class="grid grid--search">
+<div class="field"><label for="ville">Ville ou code postal</label><input id="ville" type="text" value="Lyon" autocomplete="off" aria-describedby="aide-recherche"></div>
+<div class="field"><label for="motif">Motif de la visite</label><input id="motif" type="text" value="Contrôle / détartrage" autocomplete="off" aria-describedby="aide-recherche"></div>
+<div class="field"><button class="btn btn--primary btn--block" type="submit">Voir les créneaux de démonstration</button></div>
+</div>
+<p id="aide-recherche" class="small">Simulation à scénario fixe : les valeurs saisies ne modifient pas les résultats et ne sont pas transmises.</p>
+</form></section>
+<section aria-labelledby="t-reassurance"><h2 id="t-reassurance">Ce que ce démonstrateur illustre</h2>
+<ul class="grid grid--three" style="list-style:none;padding:0">
+<li class="panel"><strong>Aperçu de confirmation</strong><br>Une page finale de simulation, sans enregistrement.</li>
+<li class="panel"><strong>Préférence de rappel (exemple)</strong><br>Présentée à titre d’exemple, jamais mémorisée.</li>
+<li class="panel"><strong>Aucune donnée de santé</strong><br>N’en saisissez aucune dans cet exercice.</li></ul></section>
+<section id="aide" aria-labelledby="t-aide"><h2 id="t-aide">Aide</h2>
+<p>Parcours : Accueil → Résultats → Cabinet et créneau → Formulaire → Confirmation. Seul le Cabinet du Parc, le mercredi 18 novembre 2026 à 14 h 30, est actif. Les autres contrôles sont désactivés et l’indiquent. Les valeurs saisies ne sont ni transmises ni enregistrées.</p>
+<p><a href="confirmation.html#mes-rendez-vous">Voir l’exemple statique « Mes rendez-vous »</a></p></section>
+<section id="informations" aria-labelledby="t-info"><h2 id="t-info">Informations de publication</h2>
+<p>Site statique (HTML et CSS) réalisé dans le cadre d’une évaluation de formation. Les cabinets, praticiens, adresses, notes et distances sont fictifs. Aucune distance n’est calculée. Aucune coordonnée personnelle n’est publiée.</p></section>
+<section id="confidentialite" aria-labelledby="t-conf"><h2 id="t-conf">Confidentialité</h2>
+<ul><li>Les champs du formulaire ne sont ni envoyés ni stockés par cette application.</li>
+<li>Aucun traceur ni cookie applicatif n’est utilisé.</li>
+<li>L’hébergeur peut traiter des données techniques (adresse IP, journaux) selon sa propre politique.</li></ul></section>
+<section id="accessibilite" aria-labelledby="t-acc"><h2 id="t-acc">Accessibilité</h2>
+<p>Démarche : lien d’évitement, focus visible, formulaires étiquetés, contrastes mesurés, cibles d’au moins 44 px. Les tests réalisés, leurs dates et leurs limites sont consignés dans la recette du dépôt (<code>docs/recette.md</code>). Cette démarche ne constitue pas un audit RGAA et ne revendique aucune conformité complète.</p></section>
+<section aria-labelledby="t-en"><h2 id="t-en">About this project</h2>
+<p lang="en">This is a training demo, not a real booking service. It shows how a static HTML and CSS interface can follow a design file. Nothing you type is sent or saved.</p></section>
+
+</div></main>
+<footer class="site-footer"><div class="container">
+<nav aria-label="Informations"><ul>
+<li><a href="index.html#informations">Informations de publication</a></li>
+<li><a href="index.html#confidentialite">Confidentialité</a></li>
+<li><a href="index.html#accessibilite">Accessibilité</a></li>
+<li><a href="index.html#aide">Aide</a></li>
+<li><a href="composants.html">Composants (support technique)</a></li>
+</ul></nav>
+<p class="small">Projet de formation fictif — aucun traceur, aucun cookie applicatif.</p>
+</div></footer>
+</body>
+</html>
