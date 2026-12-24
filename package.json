@@ -1,0 +1,47 @@
+{
+  "name": "cp4-eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:unit": "vitest",
+    "prepare": "cypress install",
+    "test:e2e": "start-server-and-test preview http://localhost:4173 'cypress run --e2e'",
+    "test:e2e:dev": "start-server-and-test 'vite dev --port 4173' http://localhost:4173 'cypress open --e2e'",
+    "lint": "run-s \"lint:*\"",
+    "lint:oxlint": "oxlint . --fix",
+    "lint:eslint": "eslint . --fix --cache",
+    "format": "oxfmt src/"
+  },
+  "dependencies": {
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitest/eslint-plugin": "^1.6.28",
+    "@vue/test-utils": "^2.6.0",
+    "cypress": "^16.5.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-cypress": "^7.2.1",
+    "eslint-plugin-oxlint": "~1.97.0",
+    "eslint-plugin-vue": "~10.13.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.0.1",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "~1.97.0",
+    "start-server-and-test": "^3.0.13",
+    "vite": "^8.4.2",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "^5.1.2",
+    "vue-eslint-parser": "^10.5.1"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.12.0"
+  }
+}
